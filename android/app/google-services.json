@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "293992251570",
+    "project_id": "ia-para-usuarios-de-vehiculos",
+    "storage_bucket": "ia-para-usuarios-de-vehiculos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293992251570:android:7e31a99c5a769b1b82c9ab",
+        "android_client_info": {
+          "package_name": "app.pro_t0_t1_p0_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvJi1wCKJFO--3MAEbFaslJcAJPcuCpeM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
